@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Alejandro Zamora is an Information Technology student at FIU. Explore his work in web development, IT operations, and a civic technology prototype.">
+  <title>Alejandro Zamora | Information Technology Portfolio</title>
+  <link rel="icon" href="images/favicon.jpg" type="image/jpeg">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="#home" aria-label="Alejandro Zamora, home">AZ<span aria-hidden="true">.</span></a>
+      <div class="header-controls">
+        <button class="theme-toggle" type="button" id="theme-toggle" aria-pressed="false" hidden>
+          <span class="theme-icon" aria-hidden="true"></span><span>Dark mode</span>
+        </button>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-navigation" hidden>
+          <span class="menu-icon" aria-hidden="true"></span><span>Menu</span>
+        </button>
+      </div>
+      <nav class="site-nav" id="site-navigation" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About Me</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <section class="hero" id="home" aria-labelledby="hero-title" tabindex="-1">
+      <div class="shell hero-grid">
+        <div class="hero-copy">
+          <p class="section-label">Information Technology · FIU</p>
+          <h1 id="hero-title">Alejandro<br>Zamora<span>.</span></h1>
+          <p class="hero-summary">I’m an Information Technology student interested in building practical tools that make work easier for people.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#projects">View my work</a>
+            <a class="button hero-secondary" href="#contact">Get in touch</a>
+          </div>
+        </div>
+        <figure class="portrait">
+          <img src="images/profile.jpg" width="480" height="600" alt="Alejandro Zamora wearing a green and white collared shirt" fetchpriority="high">
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="about" aria-labelledby="about-title" tabindex="-1">
+      <div class="shell section-split">
+        <div>
+          <p class="section-label">About Me</p>
+          <h2 id="about-title">Technology, leadership, and innovation</h2>
+        </div>
+        <div class="about-copy">
+          <p>I’m pursuing a Bachelor of Science in Information Technology at Florida International University after graduating from the Miami Dade College Honors College at the Padrón Campus.</p>
+          <p>My internship at DataRemote introduced me to IT operations, and other internship experiences gave me exposure to quality assurance, software testing, data analysis, and business processes. I’m interested in how emerging tools, including AI, can solve practical problems.</p>
+          <p>I’ve represented the Honors College as an ambassador, volunteered at the Miami Marathon, and earned fourth place in Foundations of Computer Science at the FBLA National Leadership Conference. Those experiences helped me build the communication and teamwork skills I bring to technical projects.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tinted" id="skills" aria-labelledby="skills-title" tabindex="-1">
+      <div class="shell">
+        <div class="section-heading">
+          <p class="section-label">Skills</p>
+          <h2 id="skills-title">What I work with</h2>
+        </div>
+        <div class="skills-panel">
+          <table>
+            <caption class="visually-hidden">Technical and professional skills with examples of where I used them</caption>
+            <thead>
+              <tr><th scope="col">Skill</th><th scope="col">Where I used it</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">HTML and CSS</th><td>Structured and styled the Centoria and Zmora Technologies class websites.</td></tr>
+              <tr><th scope="row">JavaScript and accessibility</th><td>Added input validation, feedback, and form previews to Zmora Technologies.</td></tr>
+              <tr><th scope="row">IT operations and prototyping</th><td>Gained hands-on experience at DataRemote and contributed to an IT assistant kiosk prototype for Coral Gables.</td></tr>
+              <tr><th scope="row">Software testing and data analysis</th><td>Developed these skills through internship work in quality assurance and business operations.</td></tr>
+              <tr><th scope="row">Teamwork and communication</th><td>Represented the Honors College at recruitment events and supported community events as a volunteer.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects" aria-labelledby="projects-title" tabindex="-1">
+      <div class="shell">
+        <div class="section-heading">
+          <p class="section-label">Projects</p>
+          <h2 id="projects-title">Selected work</h2>
+        </div>
+        <div class="project-grid" id="project-gallery"></div>
+        <noscript><p>Enable JavaScript to view the project gallery.</p></noscript>
+      </div>
+    </section>
+
+    <section class="section section-tinted" id="contact" aria-labelledby="contact-title" tabindex="-1">
+      <div class="shell contact-grid">
+        <div>
+          <p class="section-label">Contact</p>
+          <h2 id="contact-title">Let’s connect</h2>
+          <p>This demo form previews your message in the browser. Use sample details to try it.</p>
+        </div>
+        <form class="contact-form" id="contact-form">
+          <p class="form-note">Name, email, topic, and message are required.</p>
+          <div class="form-row">
+            <div class="field">
+              <label for="contact-name">Name</label>
+              <input id="contact-name" name="name" type="text" autocomplete="name" required minlength="2" maxlength="70" pattern=".*\S.*" aria-describedby="name-error">
+              <p class="field-error" id="name-error" hidden></p>
+            </div>
+            <div class="field">
+              <label for="contact-email">Email</label>
+              <input id="contact-email" name="email" type="email" autocomplete="email" required maxlength="120" aria-describedby="email-error">
+              <p class="field-error" id="email-error" hidden></p>
+            </div>
+          </div>
+          <div class="field">
+            <label for="contact-topic">Topic</label>
+            <select id="contact-topic" name="topic" required aria-describedby="topic-error">
+              <option value="">Select a topic</option>
+              <option>Project collaboration</option>
+              <option>Career opportunity</option>
+              <option>Portfolio feedback</option>
+              <option>General inquiry</option>
+            </select>
+            <p class="field-error" id="topic-error" hidden></p>
+          </div>
+          <fieldset>
+            <legend>Timeline (optional)</legend>
+            <div class="choice-row">
+              <label><input type="radio" name="timeline" value="Flexible" checked> Flexible</label>
+              <label><input type="radio" name="timeline" value="This month"> This month</label>
+            </div>
+          </fieldset>
+          <div class="field">
+            <label for="contact-message">Message</label>
+            <textarea id="contact-message" name="message" rows="4" required minlength="10" maxlength="500" aria-describedby="message-help message-error"></textarea>
+            <p class="form-note" id="message-help">Use 10 to 500 characters.</p>
+            <p class="field-error" id="message-error" hidden></p>
+          </div>
+          <label class="checkbox"><input type="checkbox" name="includeEmail"> Show my sample email in the preview</label>
+          <button class="button form-button" type="submit" disabled>Preview message</button>
+          <p id="form-status" role="status" aria-live="polite"></p>
+          <div class="message-preview" id="message-preview" role="region" aria-labelledby="preview-title" tabindex="-1" hidden>
+            <h3 id="preview-title">Message preview</h3>
+            <p id="preview-details"></p>
+            <p id="preview-message"></p>
+          </div>
+          <noscript><p class="form-note">Enable JavaScript to preview your message.</p></noscript>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <p><strong>Alejandro Zamora</strong> · Information Technology</p>
+      <a href="#home">Back to top</a>
+    </div>
+  </footer>
+</body>
+</html>
