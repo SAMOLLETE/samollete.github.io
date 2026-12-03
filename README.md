@@ -28,4 +28,4 @@ The homepage is at the repository root. The `images/` folder stores JPG assets, 
 - GitHub repository: https://github.com/SAMOLLETE/samollete.github.io
 - Published website: https://samollete.github.io/
 
-Deployment target: GitHub Pages from the root of the `main` branch. The URLs above are reserved for the planned publication and will be verified after deployment.
+GitHub Pages publishes from the root of the `main` branch. Both URLs above were verified publicly. See the performance report for browser checks and Lighthouse results from the published site.
